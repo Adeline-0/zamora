@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/db/dbconnect.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/models/register_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/views/footer.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/views/header.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/index.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/login.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/models/login_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/profile.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/models/logout_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/models/add_post.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/models/load_account_posts.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/timeline.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/models/load_all_posts.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/views/res/banner.jpg</file>
+            <file>file:/C:/xampp/htdocs/socmed_zamorab/views/res/style.css</file>
+        </group>
+    </open-files>
+</project-private>
